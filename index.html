@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <meta
+      name="description"
+      content="Encontre repositórios do GitHub por palavra-chave."
+    >
+    <title>Busca de Repositórios GitHub</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/script.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="page-header">
+        <p class="page-kicker">Explore projetos open source</p>
+        <h1>Encontre seu próximo repositório favorito.</h1>
+        <p class="page-description">
+          Pesquise projetos no GitHub e descubra o que a comunidade está criando.
+        </p>
+      </header>
+
+      <section class="search-card" aria-labelledby="search-title">
+        <h2 id="search-title">Buscar repositórios</h2>
+        <form id="search-form" role="search">
+          <label class="sr-only" for="search-input">Palavra-chave</label>
+          <span class="search-icon" aria-hidden="true"></span>
+          <input
+            id="search-input"
+            name="q"
+            type="search"
+            placeholder="Ex.: react, machine learning..."
+            autocomplete="off"
+            enterkeyhint="search"
+            aria-describedby="search-hint"
+            required
+          >
+        </form>
+        <p id="search-hint" class="search-hint">
+          Digite um termo e pressione <kbd>Enter</kbd> para buscar.
+        </p>
+      </section>
+
+      <section class="results-card" aria-labelledby="results-title">
+        <div class="results-heading">
+          <div>
+            <p class="section-label">Descobertas</p>
+            <h2 id="results-title">Repositórios</h2>
+          </div>
+          <span id="results-count" class="results-count" hidden></span>
+        </div>
+        <div
+          id="results"
+          class="results-content"
+          aria-live="polite"
+          aria-busy="false"
+        >
+          <div class="message-state">
+            <span class="state-icon state-icon-search" aria-hidden="true"></span>
+            <h3>Sua próxima descoberta começa aqui</h3>
+            <p>Faça uma busca para ver repositórios populares no GitHub.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span>Feito para quem gosta de construir.</span>
+        <span class="footer-dot" aria-hidden="true"></span>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+          Dados fornecidos pelo GitHub
+        </a>
+      </footer>
+    </main>
+  </body>
+</html>
